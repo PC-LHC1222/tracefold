@@ -1,0 +1,25 @@
+name: Feature Request
+description: Suggest a new feature or log format enhancement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem statement
+      description: What log triage workflow or problem does this feature solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the CLI flags, output format, or parser behavior you envision.
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: Sample log lines (optional)
+      description: Provide sanitized example log lines if requesting a parser enhancement.
+      render: text
